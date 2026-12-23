@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-assets="../assets/">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mero Focus | A focus timer, tasks and reports</title>
+  <meta name="description" content="A free app that brings a Pomodoro timer, tasks, reminders and reports together. Works offline in Arabic and English, with your data on your device.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mero Focus | A focus timer, tasks and reports">
+  <meta property="og:description" content="A Pomodoro timer, tasks, reminders and reports in one free app. Works offline, and your data stays on your device.">
+  <meta property="og:image" content="../assets/timer.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/app-icon.png" type="image/png">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="alternate" hreflang="ar" href="../index.html">
+  <link rel="preload" href="../assets/fonts/ibm-plex-sans-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/ibm-plex-sans-arabic-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/ibm-plex-sans-arabic-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/timer-hero.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="../styles.css?v=52">
+  <script defer src="../i18n.js"></script>
+  <script defer src="../app.js"></script>
+</head>
+<body>
+  <a class="skip-link" data-i18n="skip" href="#main"></a>
+
+  <div class="page-paper" data-collage aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav" data-i18n-aria="navAria">
+      <a class="brand" href="index.html" aria-label="Mero Focus">
+        <img class="brand-mark" src="../assets/app-icon.png" alt="" width="24" height="24">
+        <span>Mero Focus</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#tour" data-i18n="navTour"></a>
+        <a href="#reports" data-i18n="navReports"></a>
+        <a href="#faq" data-i18n="navFaq"></a>
+        <a class="button button-sm" data-cta href="../downloads/mero-focus-1.1.0-arm64-v8a.apk" download data-i18n="navCta"></a>
+      </div>
+      <div class="nav-actions">
+        <div class="lang-switch" data-i18n-aria="langAria">
+          <a href="index.html" lang="en" hreflang="en" class="is-current" aria-current="page">EN</a>
+          <a href="../index.html" lang="ar" hreflang="ar">العربية</a>
+        </div>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu" data-i18n-aria="openMenu">
+          <span class="nav-toggle-lines" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="decor hero-decor" aria-hidden="true">
+        <img class="decal d-hero-stripes-salmon" src="../assets/collage/decal_stripes_salmon.svg" alt="" width="382" height="346">
+        <img class="decal d-hero-polka" src="../assets/collage/decal_polka.svg" alt="" width="224" height="404">
+        <img class="decal d-hero-torn" src="../assets/collage/decal_torn_salmon.svg" alt="" width="486" height="504">
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow caption-1" data-i18n="heroEyebrow"></p>
+          <h1 class="heading-1 hero-title" id="hero-title" data-i18n-html="heroTitle"></h1>
+          <p class="body-2 hero-subtitle" data-i18n="heroSubtitle"></p>
+          <a class="button button-md hero-cta" data-cta href="../downloads/mero-focus-1.1.0-arm64-v8a.apk" download data-i18n="heroCta"></a>
+          <p class="caption-2 hero-proof" data-i18n="heroProof"></p>
+        </div>
+        <div class="hero-visual">
+          <div class="phone">
+            <div class="phone-screen">
+              <img src="../assets/timer-hero.webp" alt="The focus timer in Mero Focus during a session linked to a task" width="600" height="1067" fetchpriority="high" decoding="async">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tour" id="tour" aria-labelledby="tour-title">
+      <div class="decor tour-decor" aria-hidden="true">
+        <img class="decal d-tour-stripes-salmon" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/collage/decal_stripes_salmon.svg" alt="" width="382" height="346" decoding="async">
+      </div>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="heading-3" id="tour-title" data-i18n="tourTitle"></h2>
+          <p class="body-2 section-subtitle" data-i18n="tourSubtitle"></p>
+          <img class="section-squiggle" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/collage/decal_squiggle_medium.svg" alt="" width="240" height="36" aria-hidden="true" decoding="async">
+        </div>
+
+        <div class="showcase-grid">
+          <article class="card showcase-card reveal">
+            <div class="showcase-head">
+              <span class="showcase-index caption-3" aria-hidden="true">01</span>
+              <h3 class="title-2" data-i18n-index="showcase.0.title"></h3>
+            </div>
+            <div class="showcase-stage">
+              <div class="phone"><div class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/timer-hero.webp" alt="The focus session screen" width="600" height="1067" decoding="async"></div></div>
+            </div>
+            <p class="body-3" data-i18n-index="showcase.0.body"></p>
+          </article>
+
+          <article class="card showcase-card reveal">
+            <div class="showcase-head">
+              <span class="showcase-index caption-3" aria-hidden="true">02</span>
+              <h3 class="title-2" data-i18n-index="showcase.1.title"></h3>
+            </div>
+            <div class="showcase-stage">
+              <div class="phone"><div class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/tasks.webp" alt="The tasks for today screen" width="720" height="1280" decoding="async"></div></div>
+            </div>
+            <p class="body-3" data-i18n-index="showcase.1.body"></p>
+          </article>
+
+          <article class="card showcase-card reveal">
+            <div class="showcase-head">
+              <span class="showcase-index caption-3" aria-hidden="true">03</span>
+              <h3 class="title-2" data-i18n-index="showcase.2.title"></h3>
+            </div>
+            <div class="showcase-stage">
+              <div class="phone"><div class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reminders.webp" alt="The reminders screen" width="720" height="1280" decoding="async"></div></div>
+            </div>
+            <p class="body-3" data-i18n-index="showcase.2.body"></p>
+          </article>
+
+          <article class="card showcase-card reveal">
+            <div class="showcase-head">
+              <span class="showcase-index caption-3" aria-hidden="true">04</span>
+              <h3 class="title-2" data-i18n-index="showcase.3.title"></h3>
+            </div>
+            <div class="showcase-stage">
+              <div class="phone"><div class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/notification.webp" alt="The session notification on the phone" width="720" height="1280" decoding="async"></div></div>
+            </div>
+            <p class="body-3" data-i18n-index="showcase.3.body"></p>
+          </article>
+
+          <article class="card showcase-card reveal">
+            <div class="showcase-head">
+              <span class="showcase-index caption-3" aria-hidden="true">05</span>
+              <h3 class="title-2" data-i18n-index="showcase.4.title"></h3>
+            </div>
+            <div class="showcase-stage">
+              <div class="phone"><div class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/overlay.webp" alt="The floating chip above the phone screen" width="720" height="1280" decoding="async"></div></div>
+            </div>
+            <p class="body-3" data-i18n-index="showcase.4.body"></p>
+          </article>
+
+          <article class="card showcase-card reveal">
+            <div class="showcase-head">
+              <span class="showcase-index caption-3" aria-hidden="true">06</span>
+              <h3 class="title-2" data-i18n-index="showcase.5.title"></h3>
+            </div>
+            <div class="showcase-stage">
+              <div class="phone"><div class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/widgets.webp" alt="The app widgets on the home screen" width="720" height="1280" decoding="async"></div></div>
+            </div>
+            <p class="body-3" data-i18n-index="showcase.5.body"></p>
+          </article>
+        </div>
+
+        <div class="reports-block" id="reports" aria-labelledby="reports-title">
+          <div class="decor reports-decor" aria-hidden="true">
+            <img class="decal d-reports-divider" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/collage/decal_squiggle_wide.svg" alt="" width="1120" height="42" decoding="async">
+            <img class="decal d-reports-polka" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/collage/decal_polka.svg" alt="" width="224" height="404" decoding="async">
+          </div>
+          <div class="reports-head reveal">
+            <div class="reports-intro">
+              <p class="eyebrow caption-1" data-i18n="reportsEyebrow"></p>
+              <h3 class="heading-4" id="reports-title" data-i18n="reportsTitle"></h3>
+              <p class="body-3 reports-subtitle" data-i18n="reportsSubtitle"></p>
+            </div>
+            <p class="caption-2 reports-hint" data-i18n="reportsTapHint"></p>
+          </div>
+
+          <div class="report-gallery" data-report-gallery>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports-overview.webp" alt="Reports screenshot: overview of today and weekly goals" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.0.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.0.caption"></span></span>
+            </button>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports.webp" alt="Reports screenshot: monthly view with a focus time chart" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.1.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.1.caption"></span></span>
+            </button>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports-insights.webp" alt="Reports screenshot: insights and last week" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.2.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.2.caption"></span></span>
+            </button>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports-streaks.webp" alt="Reports screenshot: streaks and the monthly calendar" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.3.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.3.caption"></span></span>
+            </button>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports-day.webp" alt="Reports screenshot: sessions of a single day" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.4.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.4.caption"></span></span>
+            </button>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports-analysis.webp" alt="Reports screenshot: focus time distribution" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.5.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.5.caption"></span></span>
+            </button>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports-peak-hours.webp" alt="Reports screenshot: peak hours heatmap" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.6.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.6.caption"></span></span>
+            </button>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports-day-parts.webp" alt="Reports screenshot: day parts breakdown" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.7.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.7.caption"></span></span>
+            </button>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports-achievements.webp" alt="Reports screenshot: achievements and medals" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.8.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.8.caption"></span></span>
+            </button>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports-share.webp" alt="Reports screenshot: sharing and export options" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.9.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.9.caption"></span></span>
+            </button>
+            <button class="report-shot" type="button">
+              <span class="phone"><span class="phone-screen"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/reports-preview.webp" alt="Reports screenshot: image preview before sharing" width="720" height="1280" decoding="async"></span></span>
+              <span class="report-shot-label"><span class="caption-3" data-shot-label data-i18n-index="reportShots.10.label"></span><span class="caption-5" data-shot-caption data-i18n-index="reportShots.10.caption"></span></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="section launch-section" id="launch" aria-labelledby="launch-title">
+      <div class="container">
+        <div class="launch-heading">
+          <h2 class="eyebrow caption-1" id="launch-title" data-i18n="launchEyebrow"></h2>
+        </div>
+        <div class="launch-grid">
+          <article class="launch-card launch-founder">
+            <span class="launch-kicker" data-i18n="founderKicker"></span>
+            <div class="founder-head">
+              <h3 class="title-2">Sleman Dayoub <span class="founder-ar">· سليمان ديوب</span></h3>
+              <p class="founder-role" data-i18n="founderRole"></p>
+            </div>
+            <div class="founder-logos">
+              <a class="founder-logo" href="https://github.com/SlemanDayoub7" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+              <a class="founder-contact" href="https://www.linkedin.com/in/sleman-dayoub-6b95a6284/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span data-i18n="founderContact"></span></a>
+            </div>
+          </article>
+        </div>
+        <div class="launch-cta">
+          <a class="button button-md" data-cta href="../downloads/mero-focus-1.1.0-arm64-v8a.apk" download data-i18n="launchCta"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+      <div class="decor faq-decor" aria-hidden="true">
+        <img class="decal d-faq-brush" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/collage/decal_brush_left.svg" alt="" width="136" height="348" decoding="async">
+        <img class="decal d-faq-torn" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/collage/decal_torn_salmon.svg" alt="" width="486" height="504" decoding="async">
+      </div>
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <h2 class="heading-3" id="faq-title" data-i18n="faqTitle"></h2>
+          <p class="body-2 faq-subtitle" data-i18n="faqSubtitle"></p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item"><summary class="title-3" data-i18n-index="faq.0.q"></summary><p class="body-3" data-i18n-index="faq.0.a"></p></details>
+          <details class="faq-item"><summary class="title-3" data-i18n-index="faq.1.q"></summary><p class="body-3" data-i18n-index="faq.1.a"></p></details>
+          <details class="faq-item"><summary class="title-3" data-i18n-index="faq.2.q"></summary><p class="body-3" data-i18n-index="faq.2.a"></p></details>
+          <details class="faq-item"><summary class="title-3" data-i18n-index="faq.3.q"></summary><p class="body-3" data-i18n-index="faq.3.a"></p></details>
+          <details class="faq-item"><summary class="title-3" data-i18n-index="faq.4.q"></summary><p class="body-3" data-i18n-index="faq.4.a"></p></details>
+          <details class="faq-item"><summary class="title-3" data-i18n-index="faq.5.q"></summary><p class="body-3" data-i18n-index="faq.5.a"></p></details>
+          <details class="faq-item"><summary class="title-3" data-i18n-index="faq.6.q"></summary><p class="body-3" data-i18n-index="faq.6.a"></p></details>
+          <details class="faq-item"><summary class="title-3" data-i18n-index="faq.7.q"></summary><p class="body-3" data-i18n-index="faq.7.a"></p></details>
+          <details class="faq-item"><summary class="title-3" data-i18n-index="faq.8.q"></summary><p class="body-3" data-i18n-index="faq.8.a"></p></details>
+          <details class="faq-item"><summary class="title-3" data-i18n-index="faq.9.q"></summary><p class="body-3" data-i18n-index-html="faq.9.a"></p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="site-end">
+    <section class="section final-cta" aria-labelledby="final-title">
+      <div class="decor end-decor" aria-hidden="true">
+        <img class="decal d-end-stripes-salmon" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/collage/decal_stripes_salmon.svg" alt="" width="382" height="346" decoding="async">
+        <img class="decal d-end-polka" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/collage/decal_polka.svg" alt="" width="224" height="404" decoding="async">
+        <img class="decal d-end-torn" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-src="../assets/collage/decal_torn_salmon.svg" alt="" width="486" height="504" decoding="async">
+      </div>
+      <div class="container final-inner">
+        <img class="final-mark" src="../assets/app-icon.png" alt="" width="48" height="48">
+        <h2 class="heading-2" id="final-title" data-i18n="finalTitle"></h2>
+        <p class="body-2" data-i18n="finalBody"></p>
+        <a class="button button-md" data-cta href="../downloads/mero-focus-1.1.0-arm64-v8a.apk" download data-i18n="finalCta"></a>
+        <p class="caption-2 final-proof" data-i18n="heroProof"></p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img class="brand-mark" src="../assets/app-icon.png" alt="" width="24" height="24"><span>Mero Focus</span></a>
+          <p class="caption-2" data-i18n="footerNote"></p>
+        </div>
+        <nav class="footer-links" data-i18n-aria="footerAria">
+          <a href="privacy.html" data-i18n="privacy"></a>
+          <a href="terms.html" data-i18n="terms"></a>
+          <a href="https://github.com/SlemanDayoub7/mero_focus" rel="noopener">GitHub</a>
+        </nav>
+        <div class="footer-meta">
+          <p class="caption-3 footer-developer" data-i18n="developedBy"></p>
+          <p class="caption-3 footer-rights"><span data-i18n="rights"></span> © <span id="year"></span></p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog class="gallery-dialog" id="report-viewer" aria-labelledby="report-viewer-title">
+    <div class="gallery-dialog-panel">
+      <div class="gallery-dialog-bar">
+        <span class="caption-3 gallery-dialog-count" id="report-viewer-count" dir="ltr"></span>
+        <button class="gallery-dialog-close" type="button" data-gallery-close><span aria-hidden="true">×</span><span data-i18n="close"></span></button>
+      </div>
+      <figure class="gallery-dialog-figure">
+        <img id="report-viewer-image" alt="">
+        <figcaption class="gallery-dialog-copy">
+          <span class="caption-3" id="report-viewer-title"></span>
+          <span class="caption-2" id="report-viewer-caption"></span>
+        </figcaption>
+      </figure>
+      <div class="gallery-dialog-nav">
+        <button class="button button-sm" type="button" data-gallery-prev data-i18n="previous"></button>
+        <button class="button button-sm" type="button" data-gallery-next data-i18n="next"></button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "inLanguage": "en",
+    "mainEntity": [
+      {"@type":"Question","name":"Is the app free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every feature is available with no subscription and no ads."}},
+      {"@type":"Question","name":"Is it open source?","acceptedAnswer":{"@type":"Answer","text":"Yes. The code is available on GitHub under the MIT License."}},
+      {"@type":"Question","name":"Does it work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes. Your tasks, sessions, reports and settings are stored on your device, and day-to-day use needs no internet. The app only connects to check for updates when it opens or when you ask from Settings. You can also back up your data to a folder you choose in Settings and restore it on a new phone."}},
+      {"@type":"Question","name":"Does it support Arabic?","acceptedAnswer":{"@type":"Answer","text":"Yes. The interface is available in Arabic and English, with full right-to-left support."}},
+      {"@type":"Question","name":"Does the timer keep going if I leave the app?","acceptedAnswer":{"@type":"Answer","text":"Yes. It keeps running in the background with a notification showing the time left. On some phones, battery settings may stop it."}},
+      {"@type":"Question","name":"What is the floating chip for?","acceptedAnswer":{"@type":"Answer","text":"It shows your task, the time left and the session phase above other apps. Tap it to return to the app."}},
+      {"@type":"Question","name":"Are there home screen widgets?","acceptedAnswer":{"@type":"Answer","text":"Yes: one for today’s tasks with a play button on each, and one for your focus summary."}},
+      {"@type":"Question","name":"Can I export reports?","acceptedAnswer":{"@type":"Answer","text":"Yes: a text summary, a ready-to-share image, or a CSV file."}},
+      {"@type":"Question","name":"Why does the app ask for permissions?","acceptedAnswer":{"@type":"Answer","text":"Notifications for sessions and reminders, and display over other apps for the floating chip. The battery optimization exemption is optional."}},
+      {"@type":"Question","name":"How do I download the app and which build should I choose?","acceptedAnswer":{"@type":"Answer","text":"The main button downloads the arm64-v8a build for most modern phones. If your device is 32-bit, choose the armeabi-v7a build, or x86_64 for emulators. The app requires Android 8.0 or later."}}
+    ]
+  }</script>
+</body>
+</html>

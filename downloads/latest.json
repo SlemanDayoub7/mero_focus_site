@@ -1,0 +1,15 @@
+{
+  "version": "1.1.0",
+  "build": 3,
+  "mandatory": false,
+  "minSupportedBuild": 1,
+  "notes": {
+    "en": "• Redesigned tasks with compact cards and subtasks you can complete, run in Pomodoro, or delete.\n• Fixed tasks are now real tasks, with an option to pin any task to the fixed strip.\n• Check for updates from Settings → About, with a quick prompt when a new version is available.\n• Completed tasks reopen automatically when you start a focus session.",
+    "ar": "• تصميم جديد للمهام ببطاقات أصغر ومهام فرعية يمكن إكمالها أو تشغيلها في البومودورو أو حذفها.\n• المهام الثابتة أصبحت مهامًا حقيقية، مع إمكانية تثبيت أي مهمة في شريط المهام الثابتة.\n• تحقق من التحديثات من الإعدادات ← حول التطبيق، مع تنبيه سريع عند توفر إصدار جديد.\n• إعادة فتح المهام المكتملة تلقائيًا عند بدء جلسة تركيز."
+  },
+  "downloads": {
+    "arm64-v8a": "mero-focus-1.1.0-arm64-v8a.apk",
+    "armeabi-v7a": "https://github.com/SlemanDayoub7/mero_focus/releases/download/v1.1.0/mero-focus-1.1.0-armeabi-v7a.apk",
+    "x86_64": "https://github.com/SlemanDayoub7/mero_focus/releases/download/v1.1.0/mero-focus-1.1.0-x86_64.apk"
+  }
+}
