@@ -4,8 +4,8 @@
   "mandatory": false,
   "minSupportedBuild": 1,
   "notes": {
-    "en": "• Redesigned tasks with compact cards and subtasks you can complete, run in Pomodoro, or delete.\n• Fixed tasks are now real tasks, with an option to pin any task to the fixed strip.\n• Check for updates from Settings → About, with a quick prompt when a new version is available.\n• Completed tasks reopen automatically when you start a focus session.",
-    "ar": "• تصميم جديد للمهام ببطاقات أصغر ومهام فرعية يمكن إكمالها أو تشغيلها في البومودورو أو حذفها.\n• المهام الثابتة أصبحت مهامًا حقيقية، مع إمكانية تثبيت أي مهمة في شريط المهام الثابتة.\n• تحقق من التحديثات من الإعدادات ← حول التطبيق، مع تنبيه سريع عند توفر إصدار جديد.\n• إعادة فتح المهام المكتملة تلقائيًا عند بدء جلسة تركيز."
+    "en": "• Redesigned tasks with compact cards and subtasks you can complete, run in Pomodoro, or delete.\n• Fixed tasks are now real tasks, with an option to pin any task to the fixed strip.\n• Check for updates from Settings → About, with a quick prompt when a new version is available.\n• Starting a Pomodoro on a completed task or subtask automatically marks it as active again.",
+    "ar": "• تصميم جديد للمهام ببطاقات أصغر ومهام فرعية يمكن إكمالها أو تشغيلها في البومودورو أو حذفها.\n• المهام الثابتة أصبحت مهامًا حقيقية، مع إمكانية تثبيت أي مهمة في شريط المهام الثابتة.\n• تحقق من التحديثات من الإعدادات ← حول التطبيق، مع تنبيه سريع عند توفر إصدار جديد.\n• عند بدء بومودورو على مهمة أو مهمة فرعية مكتملة، تُعاد تلقائيًا إلى حالة «غير مكتملة»."
   },
   "downloads": {
     "arm64-v8a": "mero-focus-1.1.0-arm64-v8a.apk",
