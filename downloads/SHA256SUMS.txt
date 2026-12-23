@@ -1,3 +1,3 @@
-0a2534a53482023ba2389377ecf7df8a5df8672883980085dc6ea9bea4fa1852  mero-focus-1.1.0-arm64-v8a.apk
-129098bc9c6ae5be37bad8d0c92d88de45ee5969e8e0948f1b36675dad72b0f4  mero-focus-1.1.0-armeabi-v7a.apk
-86aacaa1daf8de3c91b0523a8ba22a5fafd113e163afbece23db2b35b705258e  mero-focus-1.1.0-x86_64.apk
+3f631a9bb2277087c5aa7e224adcd42dd22b875590f76594ec97a6c5dd572c20  mero-focus-1.1.0-arm64-v8a.apk
+dfcec7a5328bb6d293aeff0a45b6be55acb9012e0bbf20fc68c7fc67dda414cb  mero-focus-1.1.0-armeabi-v7a.apk
+9d84d83287512b343113591ff77249e97bf8f50505798dc1357732fe168ff120  mero-focus-1.1.0-x86_64.apk
